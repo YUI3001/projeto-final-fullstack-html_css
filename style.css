@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+header{
+    /* MENU EM CIMA */
+    width: 100%;
+    height: 100px;
+    border: 2px solid black;
+    background-color: rgb(115, 124, 125);
+    position: fixed;
+    p{
+        margin: 8px 10px;
+    }
+    nav{
+        display: flex;       
+        justify-content: center;
+        ul{
+            display: flex;
+            gap: 40px;
+            flex-direction: row;
+            a{
+                font-weight: 600;
+                margin: 8px 30px;
+                color: rgb(108, 39, 39);
+                text-decoration-line: underline;
+        }
+        }
+       
+    }  
+}
+main{
+    h4{
+        font-size: 20px;
+        margin: 0 20px;
+    }
+    section{
+        background: #8b7373;
+        img{
+        
+        }
+        p{
+            margin: 0 10px;
+        }
+    }
+}
+main{
+    width: 100%;
+    .introducao{
+       img{
+        height: 75px;
+       }
+    }
+
+    .curva-da-reta{
+        
+    }
+
+    .regra-de-derivacao{
+
+    }
+
+    .grafico{
+
+    }
+}
