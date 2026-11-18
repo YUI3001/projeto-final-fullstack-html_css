@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projeto_final_html</title>
+    <link href="https://fonts.googleapis.com/css2?family=Libertinus+Math&family=STIX+Two+Math&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -15,19 +16,19 @@
             <nav>
                 <ul>
                     <li>
-                        <a href="" class="">Introdução</a>
+                        <a href="#introducao" class="">Introdução</a>
 
                     </li>
                     <li>
-                        <a href="" class="">Curva da reta</a>
+                        <a href="#curva-da-reta" class="">Curva da reta</a>
 
                     </li>
                     <li>
-                        <a href="" class="">Regras de derivação</a>
+                        <a href="#regras-de-derivacao" class="">Regras de derivação</a>
 
                     </li>
                     <li>
-                        <a href="" class="">Grafico</a>
+                        <a href="#grafico" class="">Grafico</a>
 
                     </li>
                 </ul>
@@ -36,13 +37,25 @@
     </header>
     
     <main>
-        <section class="introducao">
+        <section class="introducao" id="introducao">
              <h4>introdução: </h4>
             <p>
                 Antes de falarmos sobre derivadas, é importante citar o conceito de limite, na matemática, que resumidamente é oque torna o conceito de derivada possível, é quando um número X chega tão perto de outro número, como Y, que ele passa a ser observado como se ele tendesse a ser o valor de Y.
                 Sendo assim, possível nos aproximar de zero, mas jamais sendo zero, sendo definido da seguinte forma: 
             </p>
-            <img src="/img/representaçao-limite.png" alt="Ilustração de limite">
+            <math display="block">
+                <munder>
+                    <mo>lim</mo>
+                    <mrow><mi>x</mi><mo>→</mo><mi>c</mi></mrow>
+                </munder>
+                <mrow>
+                    <mi>f</mi><mo>&#x2061;</mo>
+                    <mo>(</mo><mi>x</mi><mo>)</mo>
+                </mrow>
+                <mo>=</mo>
+                <mi>L</mi>
+            </math>
+            
             <p>
                 Derivação, logo de início é uma analogia a taxa de variação , como se você quissese saber 
                 a função sobre quanto uma caixa d'água está vazando ou a função que indica a taxa de variação que um carro desacelera.     
@@ -55,39 +68,93 @@
             <p>Vale resaltar nas notações das derivadas, que nada mais é que uma forma mais formal de escreve-la, que é dada por: 
             as duas representam a mesma coisa. 
             </p>
-            <img src="/img/Representaçao-derivada.png" alt="notação da derivada">
-            <span>OBS: vale ressaltar que embora representem a mesma coisa, ainda é válido mencionar que a letra em baixo da fração é quem deverá ser levado em consideração na hora de derivar, isso sendo explicado melhor e aprofundado em derivações parciais, mas sita-se livre para pesquisar mais sobre</span>
-         </section>
 
-        <section class="curva-da-reta">
+           <math display="block">
+            f'(x)
+            <mo>=</mo>
+            <mn></mn>
+            <munder>
+                <mo>lim</mo>
+                <mrow><mi>h</mi><mo>→</mo><mn>0</mn></mrow>
+            </munder>
+            <mfrac>
+                <mrow><mi>f(x+h) - f(x)</mi><mo>&#x2061;</mo><mi></mi></mrow>
+                <mi>h</mi>
+            </mfrac>           
+            </math>
+            <div class="obs">
+                <p>
+                    OBS: vale ressaltar que embora representem a mesma coisa, ainda é válido mencionar que a letra em baixo da fração é quem deverá ser levado em consideração na hora de derivar, isso sendo explicado melhor e aprofundado em derivações parciais, mas sita-se livre para pesquisar mais sobre
+                    <math>
+                        <mfrac>
+                            <mrow><mo>∂</mo><mi>f</mi></mrow>
+                            <mrow><mo>∂</mo><mi>x</mi></mrow>
+                        </mfrac>
+                    </math>
+                </p>
+
+            </div>
+                
+        </div>
+        </section>
+
+        <section class="curva-da-reta" id="curva-da-reta">
             <h4>Curva da reta: </h4>
             <p>É fácil encontrar a curvatura de uma reta em um gráfico linear, ou seja, nunca muda, sendo m a inclinação, se m = 2, independente de qualquer ponto que vocẽ escolher vai ser sempre a própia reta,
             mas e agora com uma curva não linear, onde o m está em constante mudança ao longo do gráfico?
             </p>
             <p>Daí que surje a ideia de encontrar uma reta que tangencia um ponto da curva, aue seria por meio da derivada em um ponto específico.</p>
-            <img src="/img/reta-na-curva.png" alt="">
+            
 
         </section>
-        <section class="regras-de-derivacao"> 
+        <section class="regras-de-derivacao" id="regras-de-derivacao">          
             <h4>Regras de derivação: </h4>
-            <p>partindo do prossuposto que o usuário usará apenas as técnicas que são realmente úteis e não como as de subsitituição e muito menos aplicará a derivada por definição como na imagem 1.3: </p>
-            <img src="/img/limite-fomula.png" alt="1.3">           
+            <p>Partindo do prossuposto que o usuário usará apenas as técnicas que são realmente úteis e não como as de subsitituição e muito menos aplicará a derivada por definição como na imagem 1.3: </p>
+            <p>Essas são algumas das técnicas usadas:</p>
+            
+            <ul>
+                <li></li>
+                <li></li>
+            </ul>
+            
+            
+
         </section>
-        <br>
-          <section class="grafico">
+        
+          <section class="grafico" id="grafico">
             <h4>Provando graficamente a derivada: </h4>
-            <img src="/img/representacao-teorica-graficamente.jpg" alt="função">
+            <img src="/img/grafico-derivada.png" alt="">
             <p>
-                Ditado o gráfico de uma função f(x) = x³-3x;
+                Ditado o gráfico de uma função f(x) = -x²;
                 analisaremos que o ponto x tende a ser o x0,
                 e a função a seguir nada mais é que oque define a variação instantânea em um ponto pertencente ao domínio do gráfico.
-
+                quando derivamos, conseguimos achar uma reta que passe por pontos definidos na curva da reta.
             </p> 
           </section>
 
     </main>
     
     <footer>
+        <section class="consideracao">
+            
+            <section class="Sobre">
+                <p>Eu quis fazer algo que me interessava e mesclar com o trabalho e expliquei com conceito matemático que é bastante usado no meu curso, sendo o mesmo engenharia de computação, 
+                    tentei ser breve nas explicações e não me aprofundei muito pelo motivo de não ser o foco desse ensino.
+
+                </p>
+            </section>
+            <section class="contato">
+                <ul>
+                    <li>
+                        email: angeloslaoqfake123@gmail.com
+                    </li>
+                    <li>
+                        contato: (85)55 123123123
+                    </li>
+                    
+                </ul>
+            </section>
+        </section>
 
     </footer>
 
