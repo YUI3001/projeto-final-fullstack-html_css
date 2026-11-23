@@ -11,6 +11,7 @@
 }
 header{
     /* ASIDE-MENU */
+
     width: 15%;
     left: 0;
     overflow: hidden;
@@ -21,6 +22,7 @@ header{
     
 
     p{
+        &:hover
         margin: 8px 10px;
     }
     nav{
@@ -69,34 +71,40 @@ main{
        
         
    
-    .obs{
-        display: flex;
-        justify-content: center;
-      p{
-        margin: 10px 0;
-        width: 50%;
-        color: rgb(63, 82, 154);
-
+        .obs{
+            display: flex;
+            justify-content: center;
+        p{
+            margin: 10px 0;
+            width: 50%;
+            color: rgb(63, 82, 154);
+        
+            }
         }
     }
-    img{
-       
-        margin: 15px;
-    }
-
-    }
-
-    .curva-da-reta{
-        
-        
-    }
-
     .regras-de-derivacao{
-        
-       
+            h3{
+                margin: 0 10px ;
+            }
+            .regras{
+                display: flex;
+                flex-direction: column;
+                gap: 30px;
+                li{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 20px;
+                    p{
+                        color: rgb(232, 237, 141);
+                    }
+                }
+            }
     }
+
+    
 
     .grafico{
+        
         display: flex;
         justify-content: center;
         img{
@@ -118,8 +126,12 @@ footer{
             }
         }
         .contato{
+            
             display: flex;
             justify-content: flex-end;
+            p{
+                margin: 20px;
+            }
             ul{
                 list-style: none;
                 li{ 
@@ -127,6 +139,7 @@ footer{
                     margin: 20px;
                 }
             }
+           
         }
     }
 }

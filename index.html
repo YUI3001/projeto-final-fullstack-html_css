@@ -63,8 +63,8 @@
                 a função sobre quanto uma caixa d'água está vazando ou a função que indica a taxa de variação que um carro desacelera.     
             </p>
             <p>
-                As derivadas, são definidas em dois tipos, sendo esses as derivadas definidas, sendo as definidas aquelas que você deseja saber a taxa de variação mas em um ponto específico, usando o exemplo do carro: a velocidade do carro é dada por uma funçãoV(t) = 5t² * 2t + 1 , sendo o t em segundos, você quer saber a velocidade do veículo nos primeiros 25 segundos
-                que ele começar a andar, para resolver esse problema, basta subistituir o t dado, sendo esse 25, pelo t da função, resultando em V(t) = 5 * 25² * 2 * 25 +1 . Seguindo o mesmo raciocínio, não há limites de quantas vezes você pode realizar uma derivada              
+                As derivadas, são definidas em dois tipos, sendo esses as derivadas definidas, sendo as definidas aquelas que você deseja saber a taxa de variação mas em um ponto específico, usando o exemplo do carro: a velocidade do carro é dada por uma funçãoV(t) = 5t² * 2t + 1 , sendo o t em segundos, você quer saber a aceleração do veículo nos primeiros 25 segundos
+                que ele começar a andar, para resolver esse problema, basta derivar e subistituir com t dado, sendo esse 25, pelo t da função, resultando em V(t) = 5 * 25² * 2 * 25 +1 . Seguindo o mesmo raciocínio, não há limites de quantas vezes você pode realizar uma derivada              
             </p>
             
             <p>Vale resaltar nas notações das derivadas, que nada mais é que uma forma mais formal de escreve-la, que é dada por: 
@@ -109,17 +109,94 @@
             
 
         </section>
-        <section class="regras-de-derivacao" id="regras-de-derivacao">          
+        <section class="regras-de-derivacao" >          
             <h4>Regras de derivação: </h4>
-            <p>Partindo do prossuposto que o usuário usará apenas as técnicas que são realmente úteis e não como as de subsitituição e muito menos aplicará a derivada por definição como na imagem 1.3: </p>
-            <p>Essas são algumas das técnicas usadas:</p>
-            
-            <ul>
-                <li></li>
-                <li></li>
-            </ul>
-            
-            
+            <p>Partindo do prossuposto que o usuário usará apenas as técnicas que são realmente úteis e não como as de subsitituição e muito menos aplicará a derivada por definição como na imagem : </p>
+            <h3>Essas são algumas das técnicas usadas:</h3>
+           <ul class="regras">
+            <li>
+                <p>Constante: a derivada de um número é zero.</p>
+                <math display="block">
+                <mfrac><mi>d</mi><mrow><mi>d</mi><mi>x</mi></mrow></mfrac>
+                <mo>(</mo><mi>c</mi><mo>)</mo>
+                <mo>=</mo><mn>0</mn>
+                </math>
+            </li>
+
+            <li>
+                <p>Potência: o expoente desce multiplicando e diminui 1.</p>
+                <math display="block">
+                <mfrac><mi>d</mi><mrow><mi>d</mi><mi>x</mi></mrow></mfrac>
+                <mo>(</mo><msup><mi>x</mi><mi>n</mi></msup><mo>)</mo>
+                <mo>=</mo>
+                <mi>n</mi><mo>&#x2062;</mo>
+                <msup><mi>x</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup>
+                </math>
+            </li>
+
+            <li>
+                <p>Constante multiplicando: ela fica e só a potência é derivada.</p>
+                <math display="block">
+                <mfrac><mi>d</mi><mrow><mi>d</mi><mi>x</mi></mrow></mfrac>
+                <mo>(</mo><mi>c</mi><mo>⋅</mo><msup><mi>x</mi><mi>n</mi></msup><mo>)</mo>
+                <mo>=</mo>
+                <mi>c</mi><mo>⋅</mo><mi>n</mi><mo>⋅</mo>
+                <msup><mi>x</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup>
+                </math>              
+            </li>
+
+            <li>
+                <p>Soma: deriva cada termo separadamente.</p>
+                <math display="block">
+                <msup><mrow><mo>(</mo><mi>f</mi><mo>+</mo><mi>g</mi><mo>)</mo></mrow><mo>′</mo></msup>
+                <mo>=</mo>
+                <msup><mi>f</mi><mo>′</mo></msup><mo>+</mo><msup><mi>g</mi><mo>′</mo></msup>
+                </math>
+            </li>
+
+            <li>
+                <p>Produto:</p>
+                <math display="block">
+                <msup><mrow><mo>(</mo><mi>f</mi><mo>⋅</mo><mi>g</mi><mo>)</mo></mrow><mo>′</mo></msup>
+                <mo>=</mo>
+                <msup><mi>f</mi><mo>′</mo></msup><mo>⋅</mo><mi>g</mi>
+                <mo>+</mo>
+                <mi>f</mi><mo>⋅</mo><msup><mi>g</mi><mo>′</mo></msup>
+                </math>
+            </li>
+
+            <li>
+                <p>Quociente:</p>
+                <math display="block">
+                <msup>
+                    <mrow><mo>(</mo><mfrac><mi>f</mi><mi>g</mi></mfrac><mo>)</mo></mrow>
+                    <mo>′</mo>
+                </msup>
+                <mo>=</mo>
+                <mfrac>
+                    <mrow>
+                    <msup><mi>f</mi><mo>′</mo></msup><mi>g</mi>
+                    <mo>−</mo>
+                    <mi>f</mi><msup><mi>g</mi><mo>′</mo></msup>
+                    </mrow>
+                    <msup><mi>g</mi><mn>2</mn></msup>
+                </mfrac>
+                </math>
+            </li>
+
+            <li>
+                <p>Regra da cadeia (função dentro de função):</p>
+                <math display="block">
+                <mfrac><mi>d</mi><mrow><mi>d</mi><mi>x</mi></mrow></mfrac>
+                <mi>f</mi><mo>(</mo><mi>g</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>)</mo>
+                <mo>=</mo>
+                <msup><mi>f</mi><mo>′</mo></msup><mo>(</mo><mi>g</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>)</mo>
+                <mo>⋅</mo>
+                <msup><mi>g</mi><mo>′</mo></msup><mo>(</mo><mi>x</mi><mo>)</mo>
+                </math>
+            </li>
+        </ul>
+                    
 
         </section>
         
@@ -156,6 +233,7 @@
                         contato: (85)55 123123123
                     </li>
                 </ul>
+                <p>Dúvidas? tnc, olha a demora que teve pra fzr tudo isso aq</p>
             </section>
         </section>
 
